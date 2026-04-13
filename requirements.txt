@@ -33,7 +33,7 @@ opencv-python==4.10.0.84
 opencv-python-headless==4.10.0.84
 packaging==24.2
 pandas==2.2.3
-pillow==11.0.0
+pillow==12.2.0
 psutil==6.1.0
 py-cpuinfo==9.0.0
 pydantic==2.10.2
